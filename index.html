@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Storage App</title>
+
+<style>
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.container {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+button, a {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, a:hover {
+  opacity: 0.9;
+}
+
+video, img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 10px;
+  border: 3px solid #eee;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#downloadBtn {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- CAMERA ACCESS -->
+<div class="container center">
+  <h2>🎥 Camera Access</h2>
+  <video id="video" autoplay playsinline></video>
+</div>
+
+<!-- CAPTURE -->
+<div class="container center">
+  <h2>📸 Capture Photo</h2>
+  <button id="captureBtn">Take Picture</button>
+</div>
+
+<!-- LOCAL PREVIEW -->
+<div class="container center">
+  <h2>🖼️ Captured Preview</h2>
+  <img id="preview" />
+</div>
+
+<!-- CLOUDINARY PREVIEW -->
+<div class="container center">
+  <h2>☁️ Uploaded to Cloudinary</h2>
+  <img id="cloudImage" />
+</div>
+
+<!-- DOWNLOAD -->
+<div class="container center">
+  <h2>⬇️ Download Image</h2>
+  <a id="downloadBtn" download="photo.jpg">Download</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
